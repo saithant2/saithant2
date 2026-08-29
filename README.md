@@ -1,13 +1,72 @@
-# Hi there, I'm Sai! 👋
+# Hi, I'm Sai Thant 
 
-### 🕵️‍♂️ Aspiring Data Analyst | CS Student @ ELTE
+###  Data and Cyber Security enthusiast  | CS Student @ ELTE
 
-I'm a Computer Science student(International) based in Budapest, with a strong passion for turning raw data into meaningful insights and cybersecurity.
+📍 Budapest, Hungary   saithantbusin@gmail.com
 
-### 🛠️ Tech Stack & Tools
-- **Data & Databases:** SQL, MySQL, Tableau (Learning)
-- **Languages:** C#, C, Python (Soon)
-- **Concepts:** Relational Databases, Window Functions, Data Cleaning
+---
+
+##  About Me
+
+I'm an international Computer Science student at Eötvös Loránd University (ELTE) in Budapest, passionate about software delivery operations, database administration, cybersecurity , and process-driven IT workflows. I thrive in structured environments where precision, reliability, and attention to detail matter.
+
+I enjoy working with SQL, relational databases, and data pipelines — turning raw information into clean, actionable outputs. Whether it's writing advanced SQL scripts, managing data imports, or supporting software delivery processes, I'm motivated by work that keeps critical systems running smoothly.
+
+-  Strong focus on process accuracy and administrative excellence
+-  Experienced in MySQL, SQL Server, and C#** data applications
+-  Reliable team player with a calm, professional demeanor under pressure
+-  Fluent in **English (C1)**, Japanese(B1) and **Burmese (Native)**
+
+---
+
+##  Tech Stack & Tools
+
+ Skills 
+ C#, C, SQL, Python (Learning)
+ MySQL, Microsoft SQL Server, SSMS 
+ CSV Data Mapping, Data Cleaning, Bash Scripting, PowerShell, CMD 
+
+
+---
+
+##  Featured Project
+
+###  AI-Powered FinTech Fraud Detection System
+> Independent Project — *Real-time transaction monitoring & data processing*
+
+- Built a real-time application using **C# and MySQL** to monitor, analyze, and flag suspicious financial transactions.
+- Authored **advanced SQL scripts** for robust data import, database exploration, and automated reporting.
+- Integrated a locally hosted **Llama 3 AI model** to evaluate behavioral anomalies.
+- Focused heavily on **data accuracy, quality assurance, and automated alert generation**.
+
+---
+
+##  Volunteer Experience
+
+###  Assistant Teacher — B.E.E. (Better English for Everyone)
+
+
+- Assisted lead teachers with **lesson preparation, attendance tracking, and material organization**.
+- Maintained accurate digital and physical records with high **attention to detail**.
+- Supported students individually, demonstrating **patience, clarity, and strong communication**.
+- Collaborated with teaching staff to foster a **positive and cooperative** learning environment.
+
+---
+
+
+---
+
+## 📈 Currently Learning
+
+- Advanced SQL & Database Optimization
+- Python for Data Automation
+- Software Supply Chain & Delivery Operations
+
+---
+
+> *"I believe the best systems run on disciplined processes, clean data, and reliable people. I'm here to be one of those people."*
+
+Thanks for stopping by! Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/sai-thant-5a440035b) or reach out via email.
 
 
 
