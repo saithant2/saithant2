@@ -1,6 +1,6 @@
 # Hi, I'm Sai Thant 
 
-###  Data and Cyber Security enthusiast  | CS Student @ ELTE
+###  Data and Ai enthusiast  | CS Student @ ELTE
 
 📍 Budapest, Hungary   saithantbusin@gmail.com
 
@@ -22,7 +22,7 @@ I enjoy working with SQL, relational databases, and data pipelines — turning r
 ##  Tech Stack & Tools
 
  Skills 
- C#, C, SQL, Python (Learning)
+ C#, C, SQL, Python 
  MySQL, Microsoft SQL Server, SSMS 
  CSV Data Mapping, Data Cleaning, Bash Scripting, PowerShell, CMD 
 
@@ -40,17 +40,20 @@ I enjoy working with SQL, relational databases, and data pipelines — turning r
 - Focused heavily on **data accuracy, quality assurance, and automated alert generation**.
 
 ---
+### FridgeChef AI | Hacktoberfest 2026 Best Gemma 4 Winner
+• Co-developed an AI recipe recommendation app in a four-person team.
+• Integrated ingredient input, dietary preferences and AI features.
+
+###  Make It Simple | Python, Flask, LLM API | In development
+• Built a PDF upload and AI-powered document analysis tool.
+• Implemented file validation and source-quote verification.
 
 ##  Volunteer Experience
 
-###  Assistant Teacher — B.E.E. (Better English for Everyone)
 
-
-- Assisted lead teachers with **lesson preparation, attendance tracking, and material organization**.
-- Maintained accurate digital and physical records with high **attention to detail**.
-- Supported students individually, demonstrating **patience, clarity, and strong communication**.
-- Collaborated with teaching staff to foster a **positive and cooperative** learning environment.
-
+###  ELTE | Research Assistant | Budapest
+• Supported survey-based research using IBM SPSS Statistics.
+• Reviewed AI-assisted educational content and analysis outputs.
 ---
 
 
